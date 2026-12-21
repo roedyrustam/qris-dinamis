@@ -30,7 +30,7 @@
     "typecheck": "pnpm -r --stream typecheck"
   },
   "devDependencies": {
-    "typescript": "^5.8.2",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.0"
   },
   "engines": {
